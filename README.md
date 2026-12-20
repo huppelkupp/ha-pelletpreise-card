@@ -1,8 +1,5 @@
 # 🌲 Pelletpreise Card für Home Assistant
 
-[![HACS Custom](https://shields.io)](https://github.com)
-[![License: MIT](https://shields.io)](LICENSE)
-
 Eine moderne, eigenständige **Lovelace-Dashboard-Card** zur übersichtlichen Darstellung und Analyse von Holzpellet-Preisen in Home Assistant.
 
 Die Karte wurde speziell als visuelle Ergänzung zur Integration **[chicohaager/ha-pelletpreise](https://github.com)** (Deutschland, Österreich & Schweiz) entwickelt, funktioniert aber ebenso flexibel mit beliebigen anderen Pelletpreis-Sensoren.
@@ -30,10 +27,7 @@ Für die automatische Bereitstellung der deutschen, österreichischen oder Schwe
 
 1. Öffne in Home Assistant **HACS** → **Frontend** (bzw. *Dashboard*).
 2. Klicke oben rechts auf das **Drei-Punkte-Menü** und wähle **Benutzerdefinierte Repositories**.
-3. Trage folgende URL ein und wähle als Typ **Dashboard** (bzw. *Lovelace*):
-   ```text
-   https://github.com
-   ```
+3. Trage die URL dieses GitHub-Repositories ein und wähle als Typ **Dashboard** (bzw. *Lovelace*).
 4. Suche in HACS nach **Pelletpreise Card**, klicke auf **Herunterladen** und lade die Seite im Browser neu (`Strg + F5` bzw. `Cmd + Shift + R`).
 
 ---
