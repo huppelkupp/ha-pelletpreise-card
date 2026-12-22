@@ -2,7 +2,7 @@
 
 ## 📸 Vorschau
 
-![Pelletpreise Card](docs/images/pelletpreise-card.png)
+![Pelletpreise Card für Home Assistant](docs/images/pelletpreise-card.png)
 
 Eine moderne, eigenständige **Lovelace-Dashboard-Card** zur übersichtlichen Darstellung und Analyse von Holzpellet-Preisen in Home Assistant.
 
